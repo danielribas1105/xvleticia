@@ -65,7 +65,7 @@ export default function HeaderSection() {
                                     </div>
                                  </div> */}
 						<Image
-							src={"/logo/XV-Leticia.png"}
+							src={"/logo/XV Leticia oficial.png"}
 							alt={"Logo 15 anos Leticia"}
 							width={700}
 							height={700}
