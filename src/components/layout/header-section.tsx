@@ -3,7 +3,6 @@
 import Image from "next/image"
 import { motion, useReducedMotion } from "framer-motion"
 
-const eventDate = "19 de março de 2027"
 const calendarUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV%20Anos%20da%20Let%C3%ADcia&dates=20270319T230000Z/20270320T020000Z&details=Uma%20noite%20especial%20para%20celebrar%20os%20XV%20anos%20da%20Let%C3%ADcia.&location=Sal%C3%A3o%20de%20Festas%20Tropical%2C%20Av.%20Monsenhor%20F%C3%A9lix%2C%20255%2C%20Iraj%C3%A1%2C%20Rio%20de%20Janeiro"
 
 export default function HeaderSection() {
@@ -68,9 +67,9 @@ export default function HeaderSection() {
                 fill
                 priority
                 sizes="(max-width: 1024px) 85vw, 430px"
-                className="object-cover object-center"
+                className="object-contain object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1c1015]/45 via-transparent to-transparent" />
+              
             </div>
             <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 rounded-full border border-[#D4AF37]/70 bg-[#241319] px-6 py-2 text-center text-xs uppercase tracking-[.24em] text-[#D4AF37]">
               Uma noite inesquecível
