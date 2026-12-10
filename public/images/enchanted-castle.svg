@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" fill="none">
+<defs>
+ <linearGradient id="sky" x1="120" y1="60" x2="760" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#54202D"/><stop offset=".55" stop-color="#26131D"/><stop offset="1" stop-color="#140E14"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#FFF4D5"/><stop offset=".65" stop-color="#E9C879"/><stop offset="1" stop-color="#C18A36" stop-opacity=".08"/></radialGradient>
+ <linearGradient id="gold" x1="200" y1="200" x2="700" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF0B5"/><stop offset=".45" stop-color="#D4AF37"/><stop offset="1" stop-color="#8E6328"/></linearGradient>
+ <linearGradient id="stone" x1="300" y1="500" x2="600" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#A86B59"/><stop offset="1" stop-color="#48232D"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="900" height="1100" rx="36" fill="url(#sky)"/>
+<circle cx="660" cy="235" r="126" fill="#E8C77B" opacity=".16" filter="url(#glow)"/><circle cx="660" cy="235" r="82" fill="url(#moon)" opacity=".95"/>
+<path d="M0 710Q175 620 340 710T900 680V1100H0Z" fill="#170F17"/>
+<path d="M0 810Q210 720 410 820T900 780V1100H0Z" fill="#24131D"/>
+<g stroke="url(#gold)" stroke-width="4" opacity=".9">
+ <path d="M125 870V510L220 425L315 510V870M585 870V490L680 405L775 490V870"/>
+ <path d="M95 510H345M555 490H805M145 510V365L220 300L295 365V510M605 490V340L680 270L755 340V490"/>
+ <path d="M185 365V285L220 250L255 285V365M645 340V260L680 225L715 260V340"/>
+ <path d="M390 870V580L450 510L510 580V870M340 580H560M410 580V450L450 410L490 450V580"/>
+ <path d="M0 870H900"/>
+</g>
+<g fill="url(#stone)" stroke="url(#gold)" stroke-width="3">
+ <path d="M145 870V520H295V870Z"/><path d="M605 870V500H755V870Z"/><path d="M365 870V590H535V870Z"/>
+ <path d="M185 520V370H255V520Z"/><path d="M645 500V345H715V500Z"/><path d="M415 590V455H485V590Z"/>
+</g>
+<g fill="#E8C77B" opacity=".9"><path d="M202 560a18 18 0 0 1 36 0v48h-36z"/><path d="M662 545a18 18 0 0 1 36 0v48h-36z"/><path d="M428 655a22 22 0 0 1 44 0v65h-44z"/></g>
+<path d="M0 925Q180 860 350 930T900 900" stroke="#D4AF37" stroke-opacity=".45" stroke-width="2"/>
+<g fill="#D4AF37"><circle cx="120" cy="210" r="4"/><circle cx="300" cy="140" r="3"/><circle cx="470" cy="260" r="4"/><circle cx="790" cy="390" r="3"/><circle cx="550" cy="120" r="2"/><circle cx="90" cy="430" r="3"/><circle cx="820" cy="650" r="4"/><circle cx="340" cy="350" r="2"/></g>
+<g stroke="#D4AF37" stroke-width="2" opacity=".75"><path d="M105 170l0 22m-11-11h22M790 160v20m-10-10h20M520 350v18m-9-9h18"/></g>
+<text x="450" y="1010" fill="#D4AF37" font-family="Georgia,serif" font-size="20" letter-spacing="8" text-anchor="middle">UM CONTO DE FADAS</text>
+</svg>
