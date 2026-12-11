@@ -7,8 +7,7 @@ import {
   CheckCircle2,
   Gift,
   MapPin,
-  Music2,
-  Rose,
+  Flower2,
   Sparkles,
 } from "lucide-react"
 
@@ -82,7 +81,7 @@ export default function ConvitePage() {
                 />
                 <div className="absolute left-1/2 top-1/2 z-10 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center">
                   <div className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-[#F5D98E] bg-[#7e1024] shadow-[0_0_35px_rgba(212,175,55,.3)] transition-transform group-hover:scale-110">
-                    <Rose className="h-8 w-8 text-[#F5D98E]" strokeWidth={1.4} />
+                    <Flower2 className="h-8 w-8 text-[#F5D98E]" strokeWidth={1.4} />
                   </div>
                   <span className="mt-4 font-title text-2xl text-[#F8E4B0]">
                     Para você
@@ -118,7 +117,7 @@ export default function ConvitePage() {
                   </p>
                   <div className="mx-auto my-6 flex max-w-xs items-center gap-3 text-[#D4AF37]">
                     <span className="h-px flex-1 bg-[#D4AF37]/60" />
-                    <Rose className="h-5 w-5" />
+                    <Flower2 className="h-5 w-5" />
                     <span className="h-px flex-1 bg-[#D4AF37]/60" />
                   </div>
                   <p className="font-title text-2xl italic text-[#F6EAD1]">
